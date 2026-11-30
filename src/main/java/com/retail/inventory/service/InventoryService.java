@@ -97,6 +97,8 @@ public class InventoryService {
         validatePositiveQuantity(quantity);
 
         product.increaseStock(quantity);
+        repository.saveProduct(product);
+
         StockMovement movement = StockMovement.create(
                 product.getBarcode(),
                 MovementType.RESTOCK,
@@ -151,6 +153,8 @@ public class InventoryService {
         }
 
         product.decreaseStock(quantity);
+        repository.saveProduct(product);
+
         StockMovement movement = StockMovement.create(
                 product.getBarcode(),
                 MovementType.SALE,
@@ -170,6 +174,8 @@ public class InventoryService {
         validatePositiveQuantity(quantity);
 
         product.increaseStock(quantity);
+        repository.saveProduct(product);
+
         StockMovement movement = StockMovement.create(
                 product.getBarcode(),
                 MovementType.RETURN,
@@ -193,6 +199,8 @@ public class InventoryService {
         }
 
         product.decreaseStock(quantity);
+        repository.saveProduct(product);
+
         StockMovement movement = StockMovement.create(
                 product.getBarcode(),
                 MovementType.WASTE,
@@ -212,6 +220,7 @@ public class InventoryService {
     public Product applyPriceIncreaseToProduct(String barcode, BigDecimal percentage) {
         Product product = getProductByBarcode(barcode);
         product.applyPriceIncrease(percentage);
+        repository.saveProduct(product);
         return product;
     }
 
@@ -225,6 +234,7 @@ public class InventoryService {
         List<Product> categoryProducts = repository.findByCategory(category);
         for (Product product : categoryProducts) {
             product.applyPriceIncrease(percentage);
+            repository.saveProduct(product);
         }
         return categoryProducts.size();
     }
@@ -244,6 +254,7 @@ public class InventoryService {
         }
 
         product.applyDiscount(discountPercentage);
+        repository.saveProduct(product);
         return product;
     }
 
@@ -266,6 +277,7 @@ public class InventoryService {
                 continue;
             }
             product.applyDiscount(discountPercentage);
+            repository.saveProduct(product);
             discountedProducts.add(product);
         }
         return discountedProducts;
