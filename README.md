@@ -79,7 +79,7 @@ Open the project in IntelliJ IDEA (or your preferred IDE), let Maven resolve dep
 ---
 
 ## Screenshots
-<img width="1100" height="60" alt="image" src="https://github.com/user-attachments/assets/c70b6eca-1e6c-47c9-a687-59321d70a875" />
+<img width="1600" height="547" alt="image" src="https://github.com/user-attachments/assets/f5c6f5da-3b33-4707-ad4c-a7345689ea1e" />
 <img width="1600" height="674" alt="image" src="https://github.com/user-attachments/assets/c46d7727-a405-4178-b64a-979a0dc46db0" />
 <img width="1281" height="457" alt="image" src="https://github.com/user-attachments/assets/9cca7774-b634-4040-b5a7-12dcf47341eb" />
 <img width="1171" height="425" alt="image" src="https://github.com/user-attachments/assets/b5fcafff-aa9c-4330-a802-7c1156f0b072" />
