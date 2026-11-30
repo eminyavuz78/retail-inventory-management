@@ -78,6 +78,16 @@ Open the project in IntelliJ IDEA (or your preferred IDE), let Maven resolve dep
 
 ---
 
+## Screenshots
+<img width="1100" height="60" alt="image" src="https://github.com/user-attachments/assets/c70b6eca-1e6c-47c9-a687-59321d70a875" />
+<img width="1600" height="674" alt="image" src="https://github.com/user-attachments/assets/c46d7727-a405-4178-b64a-979a0dc46db0" />
+<img width="1281" height="457" alt="image" src="https://github.com/user-attachments/assets/9cca7774-b634-4040-b5a7-12dcf47341eb" />
+<img width="1171" height="425" alt="image" src="https://github.com/user-attachments/assets/b5fcafff-aa9c-4330-a802-7c1156f0b072" />
+<img width="1382" height="796" alt="image" src="https://github.com/user-attachments/assets/44fcaf5f-5e18-4d9b-bc20-40f0fde99cd9" />
+<img width="1511" height="501" alt="image" src="https://github.com/user-attachments/assets/f0b79ca9-a419-4cc6-b3ae-3c346cd2f0dd" />
+
+
+
 ## Roadmap
 * [x] Layered OOP domain model & FEFO expiration engine
 * [x] JUnit 5 business rule test suite
